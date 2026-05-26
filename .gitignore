@@ -1,0 +1,12 @@
+build/
+*.so
+*.o
+*.moc
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*_autogen/
+*.user
+*.swp
+.DS_Store

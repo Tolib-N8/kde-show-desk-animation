@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "KWin/Effect",
+    "KPlugin": {
+        "Id": "kde-show-desk-animation",
+        "Name": "Show Desktop — Scatter (macOS-style)",
+        "Description": "Scatter windows to the nearest screen edge when Show Desktop is triggered",
+        "Category": "Show Desktop Animation",
+        "License": "MIT",
+        "Version": "1.0",
+        "EnabledByDefault": true,
+        "Icon": "preferences-desktop-effects",
+        "Authors": [{"Name": "Tolib-N8"}]
+    },
+    "X-KDE-Ordering": 50,
+    "X-KWin-Exclusive-Category": "show-desktop",
+    "X-Plasma-API": "javascript"
+}
